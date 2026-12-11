@@ -1,0 +1,17 @@
+{
+  "name": "openviralscore",
+  "version": "1.0.0",
+  "description": "OpenViralScore: Estimate a reel's viral potential before posting. In simple words: it scores hook, caption, timing and trend signals into one number. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "viral score",
+    "reel viral checker",
+    "instagram viral analyzer"
+  ]
+}
